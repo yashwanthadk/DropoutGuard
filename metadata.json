@@ -1,0 +1,6 @@
+{
+  "name": "DropoutGuard",
+  "description": "School Dropout Tracking and Follow-up System for teachers to record daily attendance, monitor trends, identify at-risk students, and log follow-up interventions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
